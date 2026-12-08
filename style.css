@@ -1,0 +1,221 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+
+}
+.fbheader{
+    background-color: rgba(31, 31, 151, 0.714);
+    position:relative;
+    padding:10px;
+
+
+}
+
+body{
+    background-color:rgba(190, 190, 234, 0.289);
+}
+
+.fb{
+    color:white;
+}
+
+.overall{
+    position:absolute;
+    right:30px;
+    top:18px;
+}
+
+#eml{
+    position:absolute;
+    top: -18px;
+    color:white;
+}
+
+#eml1{
+    position: absolute;
+    bottom: -18px;
+    color:white;
+    left: 20px;
+}
+
+i{
+    position:absolute;
+    bottom:-18px;
+}
+
+#pswd{
+    position: absolute;
+    top:-18px;
+    color:white;
+}
+
+#pswd1{
+    position:absolute;
+    bottom:-18px;
+    color:white;
+}
+
+#btn{
+    background-color:rgba(66, 66, 192, 0.64) ;
+    color:white;
+}
+
+.Main{
+    position:absolute;
+    right: 221px;
+    top: 65px;
+}
+
+#sg{
+    position: absolute;
+    top:52px;
+}
+
+.form{
+
+    line-height:38px;
+    top:148px;
+    position:absolute;
+}
+
+h3{
+    position:absolute;
+    top:95px;
+}
+
+/* h1{
+    position:absolute;
+    top:52px;
+}  */
+
+#mnth{
+    position:absolute;
+    right:285px;
+}
+
+#choice{
+    position:absolute;
+    right: 258px;
+    bottom: 11px;
+}
+
+#day{
+    position:absolute;
+    right: 216px;
+
+}
+
+#dchoice{
+    position:relative;
+    right: 27px;
+    bottom: -2px;
+}
+
+#year{
+    position:absolute;
+    right:130px;
+    white-space: none;
+
+}
+
+#yeard{
+    position:relative;
+    left:-24px;
+}
+
+#ychoice{
+    position:relative;
+    right:51px;
+    bottom:-2px;
+    
+}
+
+.bday{
+    position:absolute;
+    left:257px;
+    top: 349px;
+    width:150px;
+    font-size:small;
+
+}
+
+.gender{
+    position:absolute;
+    top: 397px;
+    word-spacing:20px;
+}
+
+.terms{
+    position:absolute;
+    top: 437px;
+    width:458px;
+    font-size: small;
+}
+
+#btnlast{
+    position:absolute;
+    top: 500px;
+    height: 28px;
+    width:100px;
+    background-color:green;
+    color:white;
+    border-radius :9px;
+}
+
+.finish{
+    position:absolute;
+    bottom: -531px;
+    width:458px;
+
+
+}
+
+h5{
+    position:relative;
+    bottom: -547px;
+
+}
+
+.Main1{
+    position:relative;
+    width:100%;
+    min-height:100vh;
+    background:linear-gradient(
+        to bottom,
+        #f9fafd 0px,      
+        #f9fafd 172px,    
+        #d5dae7 420px,   
+        #d8def0 100%  
+    );
+    z-index: -1;
+}
+
+.second{
+    position:absolute;
+    top: 30px;
+    left:6%;
+    width:45%;
+}
+
+.second img{
+    position:absolute;
+    top:122px;
+    left: 47px;;
+    width:100%;
+    max-width: 600px;
+    height:auto;
+    z-index: -1;
+    margin:-2px;
+    box-sizing: none;
+
+     
+}
+
+h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size:large;
+    position: absolute;
+    top: 63px;;
+    left: 38px;
+}
